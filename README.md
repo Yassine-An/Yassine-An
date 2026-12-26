@@ -1,4 +1,4 @@
-# Hi, I'm Yassine 👋
+# Hi, I'm Yassine 
 
 Beginner web developer from Morocco 🇲🇦 Building projects with PHP, JavaScript and SQL 🚀
 
