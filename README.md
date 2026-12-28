@@ -25,9 +25,5 @@ Beginner web developer from Morocco 🇲🇦 Building projects with PHP, JavaScr
 - 🛒 **EcoShop**: admin dashboard with PHP and Bootstrap
 - 🎬 **Movie Manager**: add and edit movies with PHP and PDO
 
-## My GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yassine-An&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yassine-An&layout=compact&theme=radical)
-
 ## Contact
 📫 yassine.anifag@gmail.com
