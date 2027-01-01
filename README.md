@@ -1,20 +1,18 @@
-# Hi, I'm Yassine 
+# Hi, I'm Yassine 👋
 
 Beginner web developer from Morocco 🇲🇦 Building projects with PHP, JavaScript and SQL 🚀
 
 ## About Me
 - 🎓 Trainee at CMC Marrakech-Safi
 - 🔭 Currently working on web projects with PHP and JavaScript
+- 🌱 Currently learning React
 - 💬 Ask me about HTML, CSS, PHP and SQL
 
 ## My Skills
-![HTML](https://img.shields.io/badge/HTML-85%25-E34F26?logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-80%25-1572B6?logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-65%25-F7DF1E?logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-60%25-777BB4?logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-60%25-4479A1?logo=mysql&logoColor=white)
+![My skills](./skills.svg)
 
 ## Tools
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
