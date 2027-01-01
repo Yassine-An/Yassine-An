@@ -1,6 +1,6 @@
-# Hi, I'm Yassine 👋
+# Hi, I'm Yassine 
 
-Beginner web developer from Morocco 🇲🇦 Building projects with PHP, JavaScript and SQL 🚀
+Beginner web developer from Morocco 🇲🇦 Building projects with PHP, JavaScript and SQL 
 
 ## About Me
 - 🎓 Trainee at CMC Marrakech-Safi
